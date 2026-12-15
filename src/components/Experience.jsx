@@ -6,7 +6,7 @@ const Experience = () => {
     <section className='vr-experience' id='experience'>
         <div className='vr-experience-heading'>
             <p className='vr-experience-eyebrow'>MY JOURNEY</p>
-            <h2>Where I've made impact</h2>
+            <h2>Where I've made an impact</h2>
         </div>
         <div className='vr-experience-content'>
             {experiences.map(experience => {
